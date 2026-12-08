@@ -32,18 +32,18 @@
 		<meta property="file-as" refines="#title">House of the Seven Gables, The</meta>
 		<meta property="dcterms:alternative" refines="#title">The House of the 7 Gables</meta>
 		<dc:subject id="subject-1">Historical fiction</dc:subject>
-		<dc:subject id="subject-2">Domestic fiction</dc:subject>
-		<dc:subject id="subject-3">Paranormal fiction</dc:subject>
-		<dc:subject id="subject-4">Haunted houses--Fiction</dc:subject>
-		<dc:subject id="subject-5">Salem (Mass.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85061165</meta>
+		<dc:subject id="subject-2">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh86004353</meta>
+		<dc:subject id="subject-3">Paranormal fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh98004865</meta>
+		<dc:subject id="subject-4">Haunted houses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008105495</meta>
+		<dc:subject id="subject-5">Salem (Mass.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008116848</meta>
 		<meta property="schema:genre">Fiction</meta>
